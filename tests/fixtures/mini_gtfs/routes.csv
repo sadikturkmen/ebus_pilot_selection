@@ -1,0 +1,7 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_desc,route_code
+MR42_D,IETT,MR42,MR42 Mini Fixture,3,fixture stop-derived shape,MR42_D
+MR42_G,IETT,MR42,MR42 Mini Fixture,3,fixture stop-derived shape,MR42_G
+MR60_D,IETT,MR60,MR60 Mini Fixture,3,fixture stop-derived shape,MR60_D
+MR60_G,IETT,MR60,MR60 Mini Fixture,3,fixture stop-derived shape,MR60_G
+89BS_D,IETT,89BS,89BS Mini Fixture,3,fixture stop-derived shape,89BS_D
+89BS_G,IETT,89BS,89BS Mini Fixture,3,fixture stop-derived shape,89BS_G

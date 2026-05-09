@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Local notebooks and IDE state
+.ipynb_checkpoints/
+.DS_Store
+/deneme.ipynb
+
+# Large raw data and generated artifacts
+hourly_transportation_*.csv
+cache/
+outputs/
+data/interim/
+data/*.csv
+data/generation_notes.txt
+requested_lines_data/
+screencapture-*.pdf
+
+# Local derived analysis files
+bus_line_density_*.csv
+/routes.csv
+/trips.csv
+/857998e9-*.csv

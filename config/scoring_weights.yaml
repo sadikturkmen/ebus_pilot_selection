@@ -1,0 +1,6 @@
+weights:
+  demand: 0.40
+  distance: 0.30
+  slope: 0.20
+  stops: 0.10
+stop_score_cap: 50

@@ -1,0 +1,4 @@
+line_name,rank,total_passage,total_passenger,avg_daily_passage,avg_daily_passenger,observed_station_count
+MR42,1,390000,360000,13000,12000,3
+89BS,2,280000,255000,9333.33,8500,3
+MR60,3,170000,150000,5666.67,5000,3

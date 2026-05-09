@@ -1,0 +1,4 @@
+line_name,api_line_name,api_line_length_km,api_trip_duration_min,api_tariff
+MR42,MR42 Mini Fixture,1.2,18,Normal
+MR60,MR60 Mini Fixture,2.9,31,Normal
+89BS,89BS Mini Fixture,5.1,48,Normal

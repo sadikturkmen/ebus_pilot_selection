@@ -1,0 +1,7 @@
+trip_id,route_id,service_id,trip_headsign,direction_id,shape_id
+MR42_D_sample,MR42_D,sample,MR42 end,0,MR42_D
+MR42_G_sample,MR42_G,sample,MR42 start,1,MR42_G
+MR60_D_sample,MR60_D,sample,MR60 end,0,MR60_D
+MR60_G_sample,MR60_G,sample,MR60 start,1,MR60_G
+89BS_D_sample,89BS_D,sample,89BS end,0,89BS_D
+89BS_G_sample,89BS_G,sample,89BS start,1,89BS_G
